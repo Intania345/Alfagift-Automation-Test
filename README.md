@@ -24,13 +24,13 @@ With following dependencies:
 <br>
 #### Mobile Automation - Sauce Labs app :
 Feature: Purchase Sauce Labs Items <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Scenario: User can purchase Sauce Labs Items <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given The app is launched and user can login to app <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User select items <br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User verify carts page and proceed to checkout <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User fill out the checkout information <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User finish the checkout step <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  The order is placed successfully <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Scenario: User can purchase Sauce Labs Items
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given The app is launched and user can login to app
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User select items
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User verify carts page and proceed to checkout
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User fill out the checkout information
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User finish the checkout step
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  The order is placed successfully
 <br>
 The record documentation here : https://drive.google.com/file/d/1ZXn6TXrM9QiOK3uNKt2wNQWeD4wvtDNn/view?usp=sharing
 <br><br>     
