@@ -19,10 +19,9 @@ With following dependencies:
 - jackson-databind 2.17.0
 - junit 4.13.2
 
-<br>
 ## Automated Scenario
-The scenario automated in this script is: <br>
-** Mobile Automation - Sauce Labs app : <br>
+The scenario automated in this script is:
+** Mobile Automation - Sauce Labs app :
 Feature: Purchase Sauce Labs Items <br>
     Scenario: User can purchase Sauce Labs Items <br>
         Given The app is launched and user can login to app <br>
