@@ -21,7 +21,8 @@ With following dependencies:
 
 ## Automated Scenario
 The scenario automated in this script is:
-** Mobile Automation - Sauce Labs app :
+<br>
+### Mobile Automation - Sauce Labs app :
 Feature: Purchase Sauce Labs Items <br>
     Scenario: User can purchase Sauce Labs Items <br>
         Given The app is launched and user can login to app <br>
@@ -34,9 +35,8 @@ Feature: Purchase Sauce Labs Items <br>
 The record documentation here : https://drive.google.com/file/d/1ZXn6TXrM9QiOK3uNKt2wNQWeD4wvtDNn/view?usp=sharing
 <br><br>     
 
-** API Automation (fakerapi):<br>
+### API Automation (fakerapi):
   Feature: Verify following response data persons endpoint <br>
-
   Scenario: Verify the value of total data should return the expected amount “10”
     Given User sets API endpoint with query parameters
     When  User sends GET request to api v2 persons
