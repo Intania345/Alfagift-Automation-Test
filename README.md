@@ -20,9 +20,9 @@ With following dependencies:
 - junit 4.13.2
 
 ## Automated Scenario
-The scenario automated in this script is:
+**The scenario automated in this script is:**
 <br>
-### Mobile Automation - Sauce Labs app :
+#### Mobile Automation - Sauce Labs app :
 Feature: Purchase Sauce Labs Items <br>
     Scenario: User can purchase Sauce Labs Items <br>
         Given The app is launched and user can login to app <br>
@@ -35,7 +35,7 @@ Feature: Purchase Sauce Labs Items <br>
 The record documentation here : https://drive.google.com/file/d/1ZXn6TXrM9QiOK3uNKt2wNQWeD4wvtDNn/view?usp=sharing
 <br><br>     
 
-### API Automation (fakerapi):
+#### API Automation (fakerapi):
   Feature: Verify following response data persons endpoint <br>
   Scenario: Verify the value of total data should return the expected amount “10”
     Given User sets API endpoint with query parameters
