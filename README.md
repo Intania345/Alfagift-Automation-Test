@@ -31,29 +31,29 @@ Feature: Purchase Sauce Labs Items <br>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User fill out the checkout information
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User finish the checkout step
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  The order is placed successfully
-<br>
+<br><br>
 The record documentation here : https://drive.google.com/file/d/1ZXn6TXrM9QiOK3uNKt2wNQWeD4wvtDNn/view?usp=sharing
 <br><br>     
 
-#### API Automation (fakerapi):
+#### API Automation (fakerapi) :
 Feature: Verify following response data persons endpoint <br>
 &nbsp;&nbsp;&nbsp;&nbsp;Scenario: Verify the value of total data should return the expected amount “10”
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given User sets API endpoint with query parameters
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User sends GET request to api v2 persons
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Response should have status code 200
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   Total data should be 10
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given User sets API endpoint with query parameters
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User sends GET request to api v2 persons
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Response should have status code 200
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   Total data should be 10
 <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Scenario: Verify each person’s gender should return the expected value “male”
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given User sets API endpoint with query parameters
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User sends GET request to api v2 persons
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Response should have status code 200
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   Each gender of persons should be "male"
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given User sets API endpoint with query parameters
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User sends GET request to api v2 persons
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Response should have status code 200
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   Each gender of persons should be "male"
 <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Scenario: Verify each person’s birthday should return the value between the given birthday_start, and birthday_end
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given User sets API endpoint with query parameters
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User sends GET request to api v2 persons
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Response should have status code 200
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   Each birthday of persons should be between "1990-01-01" and "2000-12-31"
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given User sets API endpoint with query parameters
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  User sends GET request to api v2 persons
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Response should have status code 200
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   Each birthday of persons should be between "1990-01-01" and "2000-12-31"
 <br><br>
 The record documentation here : https://drive.google.com/file/d/1LBzbGRWxgoVoh7rxjoCauAOOUR9E37UP/view?usp=sharing
 <br><br>
@@ -61,10 +61,10 @@ The record documentation here : https://drive.google.com/file/d/1LBzbGRWxgoVoh7r
 #### Mobile Automation - Alfagift app :
 Feature: Verify the app works <br>
 &nbsp;&nbsp;&nbsp;&nbsp;Scenario: Login with unregistered account
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given Launch the app and go to login page
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  Login with unregistered account
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Get error validation
-<br>
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given Launch the app and go to login page
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  Login with unregistered account
+<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Get error validation
+<br><br>
 The record documentation here : https://drive.google.com/file/d/1yxjZJ7FC2eIBtyIE4GwiFj0BdJ6M-Rim/view?usp=sharing
 <br><br>
 
