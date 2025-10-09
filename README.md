@@ -130,7 +130,7 @@ Alfagift-Automation-Test
 |       ├── target/
 |       ├── pom.xml           
 │   └── ...
-├── databaseQuery.pdf
+├── Database Query - Mutiara Intania.pdf
 ├── requirements.txt
 └── README.md
 ```
