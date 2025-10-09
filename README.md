@@ -32,7 +32,7 @@ Feature: Purchase Sauce Labs Items <br>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   User finish the checkout step
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  The order is placed successfully
 <br><br>
-The record documentation here : https://drive.google.com/file/d/1ZXn6TXrM9QiOK3uNKt2wNQWeD4wvtDNn/view?usp=sharing
+* The record documentation here : https://drive.google.com/file/d/1ZXn6TXrM9QiOK3uNKt2wNQWeD4wvtDNn/view?usp=sharing
 <br><br>     
 
 #### API Automation (fakerapi) :
@@ -55,7 +55,7 @@ Feature: Verify following response data persons endpoint <br>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Response should have status code 200
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And   Each birthday of persons should be between "1990-01-01" and "2000-12-31"
 <br><br>
-The record documentation here : https://drive.google.com/file/d/1LBzbGRWxgoVoh7rxjoCauAOOUR9E37UP/view?usp=sharing
+* The record documentation here : https://drive.google.com/file/d/1LBzbGRWxgoVoh7rxjoCauAOOUR9E37UP/view?usp=sharing
 <br><br>
 
 #### Mobile Automation - Alfagift app :
@@ -65,7 +65,7 @@ Feature: Verify the app works <br>
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When  Login with unregistered account
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then  Get error validation
 <br><br>
-The record documentation here : https://drive.google.com/file/d/1yxjZJ7FC2eIBtyIE4GwiFj0BdJ6M-Rim/view?usp=sharing
+* The record documentation here : https://drive.google.com/file/d/1yxjZJ7FC2eIBtyIE4GwiFj0BdJ6M-Rim/view?usp=sharing
 <br><br>
 
 
@@ -137,7 +137,7 @@ Alfagift-Automation-Test
 
 
 ## Environment Setup
-Make sure the following tools are installed:
+**Make sure the following tools are installed:**
 - IntelliJ IDE >> https://www.jetbrains.com/idea/download/?section=windows
 - Android Studio >> https://developer.android.com/studio/install?hl=id
 - Java >> https://www.oracle.com/java/technologies/downloads/
@@ -150,7 +150,7 @@ Make sure the following tools are installed:
 - Sauce Labs mobile app >> https://github.com/saucelabs/sample-app-mobile/releases
 
 ## Install Dependencies and How to Run the Script
-After installation, make sure the following steps are correct:
+**After installation, make sure the following steps are correct:**
 - Clone the repository : https://github.com/Intania345/Alfagift-Automation-Test.git
 - Adding 'ANDROID_HOME' and 'MAVEN_HOME' in environment variables
 - Start Appium Server in terminal with code 
