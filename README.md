@@ -22,7 +22,7 @@ With following dependencies:
 <br>
 ## Automated Scenario
 The scenario automated in this script is: <br>
-** Mobile Automation - Sauce Labs app :<br>
+** Mobile Automation - Sauce Labs app : <br>
 Feature: Purchase Sauce Labs Items <br>
     Scenario: User can purchase Sauce Labs Items <br>
         Given The app is launched and user can login to app <br>
