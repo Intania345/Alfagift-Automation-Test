@@ -19,18 +19,18 @@ With following dependencies:
 - jackson-databind 2.17.0
 - junit 4.13.2
 
-
+<br>
 ## Automated Scenario
 The scenario automated in this script is: <br>
 ** Mobile Automation - Sauce Labs app :<br>
-Feature: Purchase Sauce Labs Items 
-  Scenario: User can purchase Sauce Labs Items 
-    Given The app is launched and user can login to app 
-    When  User select items 
-    And   User verify carts page and proceed to checkout
-    And   User fill out the checkout information
-    And   User finish the checkout step
-    Then  The order is placed successfully
+Feature: Purchase Sauce Labs Items <br>
+    Scenario: User can purchase Sauce Labs Items <br>
+        Given The app is launched and user can login to app <br>
+        When  User select items <br> 
+        And   User verify carts page and proceed to checkout <br>
+        And   User fill out the checkout information <br>
+        And   User finish the checkout step <br>
+        Then  The order is placed successfully <br>
 <br>
 The record documentation here : https://drive.google.com/file/d/1ZXn6TXrM9QiOK3uNKt2wNQWeD4wvtDNn/view?usp=sharing
 <br><br>     
